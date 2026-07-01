@@ -1,0 +1,44 @@
+name: daily-digest
+
+# 每天 UTC 01:00 (北京 09:00) 触发；也可手动运行。
+# 注意：打分需要 LLM，写入需要飞书鉴权。默认不执行真实步骤，
+# 请按注释接入你自己的 LLM API key 和飞书凭证后再启用。
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 1 * * *"
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch RSS
+        run: python -m acgdaily fetch
+
+      # - name: Score with LLM
+      #   env:
+      #     OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      #   run: python your_scoring_script.py  # 读 out/acg_*.md -> 写 out/scored.json
+
+      # - name: Build cards
+      #   run: python -m acgdaily build
+
+      # - name: Push to Feishu
+      #   env:
+      #     # 飞书写入需要 lark-cli 鉴权，CI 环境需另行注入 token / 改用应用身份
+      #     LARK_TOKEN: ${{ secrets.LARK_TOKEN }}
+      #   run: python -m acgdaily push
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-output
+          path: out/

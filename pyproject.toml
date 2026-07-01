@@ -1,0 +1,19 @@
+[project]
+name = "acg-daily-digest"
+version = "1.0.0"
+description = "动漫游戏行业资讯日报工具：RSS 抓取 + 打分筛选 + 飞书多维表格"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["rss", "anime", "game", "digest", "feishu", "lark", "acg"]
+dependencies = []
+
+[project.scripts]
+acgdaily = "acgdaily.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["acgdaily"]

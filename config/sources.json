@@ -1,0 +1,20 @@
+{
+  "_comment": "RSS 源清单。domain: game|anime；region: cn|global；anime_only=true 表示综合流媒体源，只保留动画相关条目。可自由增删。",
+  "sources": [
+    { "name": "机核",               "url": "https://www.gcores.com/rss",                   "domain": "game",  "region": "cn" },
+    { "name": "游研社",             "url": "https://www.yystv.cn/rss/feed",                "domain": "game",  "region": "cn" },
+    { "name": "触乐",               "url": "https://www.chuapp.com/feed",                  "domain": "game",  "region": "cn" },
+    { "name": "Eurogamer",          "url": "https://www.eurogamer.net/feed",               "domain": "game",  "region": "global" },
+    { "name": "PC Gamer",           "url": "https://www.pcgamer.com/rss/",                 "domain": "game",  "region": "global" },
+    { "name": "GamesIndustry",      "url": "https://www.gamesindustry.biz/feed",           "domain": "game",  "region": "global" },
+    { "name": "Rock Paper Shotgun", "url": "https://www.rockpapershotgun.com/feed",        "domain": "game",  "region": "global" },
+    { "name": "Nintendo Life",      "url": "https://www.nintendolife.com/feeds/latest",    "domain": "game",  "region": "global" },
+    { "name": "Anime News Network", "url": "https://www.animenewsnetwork.com/all/rss.xml", "domain": "anime", "region": "global" },
+    { "name": "ANN Newsroom",       "url": "https://www.animenewsnetwork.com/newsroom/rss.xml", "domain": "anime", "region": "global" },
+    { "name": "Crunchyroll",        "url": "https://www.crunchyroll.com/rss/anime",        "domain": "anime", "region": "global" },
+    { "name": "Otaku USA",          "url": "https://otakuusamagazine.com/feed/",           "domain": "anime", "region": "global" },
+    { "name": "MyAnimeList",        "url": "https://myanimelist.net/rss/news.xml",         "domain": "anime", "region": "global" },
+    { "name": "Anime Corner",       "url": "https://animecorner.me/feed/",                 "domain": "anime", "region": "global" },
+    { "name": "What's on Netflix",  "url": "https://www.whats-on-netflix.com/feed/",       "domain": "anime", "region": "global", "anime_only": true }
+  ]
+}

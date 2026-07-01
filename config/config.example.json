@@ -1,0 +1,33 @@
+{
+  "_comment": "复制本文件为 config.json 并填入你自己的值。config.json 已被 .gitignore 忽略，不会泄露。",
+
+  "feishu": {
+    "_comment": "飞书多维表格信息。首次运行 `python -m acgdaily setup-base` 会自动创建表并回填这里。",
+    "base_token": "",
+    "table_id": "",
+    "table_url": ""
+  },
+
+  "digest": {
+    "_comment": "抓取与筛选参数",
+    "days": 3,
+    "max_items": 150,
+    "anime_min": 40,
+    "min_score": 35,
+    "top_n": 8,
+    "enable_cn_anime_search": true
+  },
+
+  "field_names": {
+    "_comment": "飞书表字段名，可按需改成你喜欢的叫法（改后需与已建表一致）",
+    "title": "标题",
+    "domain": "领域",
+    "region": "地区",
+    "source": "来源",
+    "score": "总分",
+    "why": "为什么值得做",
+    "angles": "可以从哪些角度切入",
+    "passed": "是否过线",
+    "date": "日期"
+  }
+}
